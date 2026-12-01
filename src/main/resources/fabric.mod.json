@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "totemofmembers",
+  "version": "${version}",
+  "name": "Totem of Members",
+  "description": "Custom totems and an 81-slot ender chest. Server-side: vanilla clients can join without the mod.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.totemofmembers.fabric.TotemOfMembersMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
